@@ -52,12 +52,12 @@ You can use the timeline in DaVinci Resolve to calculate the final time. Timelin
 
 __PAL__
 
-- __totalFrames / 50__
+- __(endFrame - startFrame) / 50__
 - __Example__:*&#x20;*__940 / 50 = 18.800s&#xA0;__
 
 __NTSC__
 
-- __totalFrames / 60__
+- __(endFrame - startFrame) / 60__
 - __Example__: __1189 / 60 = 19.817s&#xA0;__
 
 Alternatively just simply take hours, minutes and seconds from the timecode. Formula for milliseconds for total leftover frame count that is lower than timeline framerate is calculated like this:
