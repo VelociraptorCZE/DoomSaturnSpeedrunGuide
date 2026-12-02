@@ -2,15 +2,17 @@
 
 ### Timer start
 
-Timer starts on the first frame, when the level is fully rendered, including HUD. Not when the user assumes control of a player.
+Timer starts on the first frame, when the level is __fully rendered__, including __HUD__ and __skybox__ (where applicable). It isn't started when the user assumes control of a player.
 
-*One frame before timer start: HUD is already fully rendered*
+![](https://speedrun.com/static/blob/1n59jdmz.jpg)
 
-![](https://www.speedrun.com/static/blob/1n59jdmz.jpg)
+> *One frame before timer start: HUD is already fully rendered*
 
-*__Timer starts here:__ Level is fully rendered along with the HUD*
+---
 
-![](https://www.speedrun.com/static/blob/1n7qv40z.jpg)
+![](https://speedrun.com/static/blob/1n7qv40z.jpg)
+
+> *__Timer starts here:__ Level is fully rendered along with the HUD (first frame of your run)*
 
 ---
 
@@ -18,13 +20,13 @@ Timer starts on the first frame, when the level is fully rendered, including HUD
 
 After ending an IL (e.g. pressing exit switch), the timer ends on a first frame, when screen goes into full black screen after you finish the level.
 
-*One frame before timer end: HUD is replaced by black bar*
+![](https://speedrun.com/static/blob/7n68v6je.jpg)
+> *One frame before timer end: HUD is replaced by a black bar*
 
-![](https://www.speedrun.com/static/blob/7n68v6je.jpg)
+---
 
-*__Timer ends here__: This is the first frame where screen goes fully black after level is finished*
-
-![](https://www.speedrun.com/static/blob/rnqxv6rz.jpg)
+![](https://speedrun.com/static/blob/rnqxv6rz.jpg)
+> *__Timer ends here__: This is the first frame where screen goes fully black after level is finished (final time: 7.800s - see examples below)*
 
 ---
 
@@ -42,6 +44,7 @@ After ending an IL (e.g. pressing exit switch), the timer ends on a first frame,
     - level reset through pause menu
     - cheat level select menu
 - *Tip: OBS is recommended for recording, as it allows you to easily set exact integer FPS values in the video settings.*
+- *IL runs taken from full game runs are accepted, as long as they comply with all rules*
 
 ### Final time calculation
 
@@ -57,7 +60,7 @@ __NTSC__
 - __totalFrames / 60__
 - __Example__: __1189 / 60 = 19.817s&#xA0;__
 
-Alternatively just simply take hours, minutes and seconds from the timecode. Formula for milliseconds for total leftover frame count that is lower than regional framerate is calculated like this:
+Alternatively just simply take hours, minutes and seconds from the timecode. Formula for milliseconds for total leftover frame count that is lower than timeline framerate is calculated like this:
 
 __PAL__
 
@@ -71,4 +74,4 @@ __NTSC__
   - &#xA0;*&#x20;19 + (31 / 60) = 19.517s*__&#xA0;__
   - &#xA0;*&#x20;1 minute 19 seconds + (31 / 60) = 1:19.517*__&#x20;__*(1 m, 19 s and 517 ms)*
 
-If you are unsure about your time, don’t worry and submit your run. We’ll retime it if necessary.
+### If you are unsure about your time, don’t worry and submit your run. We’ll retime it if necessary.
