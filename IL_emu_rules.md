@@ -21,7 +21,7 @@ Timer starts on the first frame, when the level is __fully rendered__, including
 After ending an IL (e.g. pressing exit switch), the timer ends on a first frame, when screen goes into full black screen after you finish the level.
 
 ![](https://speedrun.com/static/blob/7n68v6je.jpg)
-> *One frame before timer end: HUD is replaced by a black bar*
+> *One frame before timer end: HUD might replaced by a black bar. (Please note, that this frame might be skipped, but if it's in your run, don't use it as timer end).*
 
 ---
 
