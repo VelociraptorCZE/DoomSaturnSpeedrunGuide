@@ -39,6 +39,7 @@ After ending an IL (e.g. pressing exit switch), the timer ends on a first frame,
 - __Game Speed:__ Speeding up PAL versions to run at 60 Hz is strictly prohibited; the game must run at __100% native emulation speed__. *(Note: Setting&#x20;*&#x73;s.region_autodetect 1 *in your &#x20;*&#x6D;ednafen.cf&#x67;*&#x20;file ensures this.)*
 - __Individual Level (IL) Requirements:__
   - Runs must be __Pistol Start__ only.
+  - Pausing during an IL is prohibited
   - Recordings must include the level selection prior to the run via these options
     - the main menu
     - level reset through pause menu
